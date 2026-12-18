@@ -11,7 +11,7 @@
 
 | Project | Purpose | Live preview |
 | --- | --- | --- |
-| Al-Sharif Pharmacy | Six informational pages centered on the location recorded in the provincial directory. | [View website](https://516hackers.github.io/pharmacy_websites/al_sharif_pharmacy/) |
+| Al-Sharif Pharmacy | Seven informational pages centered on the location recorded in the provincial directory. | [View website](https://516hackers.github.io/pharmacy_websites/al_sharif_pharmacy/) |
 
 ## Browse and preview
 

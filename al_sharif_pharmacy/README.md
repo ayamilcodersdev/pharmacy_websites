@@ -31,6 +31,7 @@ Topics: `html` · `css` · `javascript` · `responsive-design` · `static-site` 
 | `directions.html` | Map search with no unverified pin |
 | `faq.html` | Accessible, native disclosures |
 | `sources.html` | Provenance and scope limits |
+| `address-guide.html` | Read, copy, and share the listed address |
 
 Shared files: `styles.css` (responsive layout and reduced-motion treatment), `site.js` (progressive copy-address control), `route.svg` (original, decorative route motif).
 
@@ -41,7 +42,7 @@ Shared files: `styles.css` (responsive layout and reduced-motion treatment), `si
    ```sh
    python3 -m http.server 8000
    ```
-3. Visit `http://localhost:8000/` and navigate among all six pages.
+3. Visit `http://localhost:8000/` and navigate among all seven pages.
 4. In a clipboard-enabled browser context, try **Copy address**. If unavailable, select and copy the printed address.
 
 ## Verification
@@ -50,7 +51,7 @@ Shared files: `styles.css` (responsive layout and reduced-motion treatment), `si
 - The FAQ works without JavaScript. The copy action is progressively enhanced.
 - The Google Maps link is an address search, not an official or geocoded storefront pin.
 - The prototype uses original vector art and no remote assets on its HTML pages. README badges are external.
-- Pages have a visible unofficial notice and a no-index instruction. No-index is not access control.
-- No business outreach, contact collection or official branding is represented.
+- Each of the seven pages contains a hero, six informational sections, a next-page panel, and a verified-source address section. Pages have a visible unofficial notice and a no-index instruction. No-index is not access control.
+- No authentic logo with documented reuse permission was found. The decorative star and route artwork are not represented as business branding.
 
 Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).
