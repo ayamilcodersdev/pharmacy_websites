@@ -1,10 +1,10 @@
 # Pharmacy website gallery
 
-**[▶ Open the live Pharmacy gallery](https://516hackers.github.io/pharmacy_websites/)**
+**[▶ Open the live Pharmacy gallery](https://ayamilcodersdev.github.io/pharmacy_websites/)**
 
 ![Static HTML](https://img.shields.io/badge/stack-HTML%2C%20CSS%2C%20JS-0552df?style=flat-square) ![Independent concepts](https://img.shields.io/badge/scope-portfolio%20demo-0f3cb0?style=flat-square)
 
-[Portfolio dashboard](https://516hackers.github.io/website_portfolio/) · [Project guide](./al_sharif_pharmacy/README.md)
+[Portfolio dashboard](https://ayamilcodersdev.github.io/website_portfolio/) · [Project guide](./al_sharif_pharmacy/README.md)
 
 > [!NOTE]
 > An independent Ayamil Coders portfolio example. This is not the organization's official website.
@@ -13,7 +13,7 @@
 
 | Project | Purpose | Live preview |
 | --- | --- | --- |
-| Al-Sharif Pharmacy | Seven informational pages centered on the location recorded in the provincial directory. | [Preview Al-Sharif Pharmacy](https://516hackers.github.io/pharmacy_websites/al_sharif_pharmacy/) |
+| Al-Sharif Pharmacy | Seven informational pages centered on the location recorded in the provincial directory. | [Preview Al-Sharif Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/) |
 
 ## Browse and preview
 
