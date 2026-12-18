@@ -44,3 +44,18 @@ footer{background:#dfe9dc}.foot p{margin:0;color:#294b3d;font-size:.86rem}
 .band-7 .status{grid-column:1 / -1}.band-7 a{font-weight:650}.band-7 button{margin:0;justify-self:start}
 .next.wrap{margin:2.2rem auto;min-height:0}
 @media(max-width:660px){.band-inner,.band-7 .band-inner{grid-template-columns:1fr}.band{min-height:0;padding:2.35rem 0}.band h2{font-size:clamp(1.7rem,7.9vw,2.7rem)}}
+
+/* Long-scroll chapter compositions. Each chapter owns its heading and prose. */
+.band{padding:clamp(3.5rem,6.2vw,6rem) 0;min-height:0}
+.band-inner{gap:clamp(2rem,4vw,4rem);align-items:center}
+.chapter-heading h2{margin-top:1.1rem;max-width:15ch}
+.chapter-copy{padding:clamp(1.8rem,3.4vw,3.2rem);border:1px solid rgba(72,107,81,.33);border-radius:1.65rem;max-width:100%;background:#fcfdf94f}
+.chapter-copy p+p{margin-top:1.35rem}
+.band-2 .chapter-heading,.band-5 .chapter-heading{grid-column:2;grid-row:1}.band-2 .chapter-copy,.band-5 .chapter-copy{grid-column:1;grid-row:1}
+.band-3 .chapter-copy{background:#ffffff10;border-color:#9ec4ac64}
+.band-4 .band-inner,.band-6 .band-inner{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.band-4 .chapter-copy{border:0;border-left:3px solid #79a383;border-radius:0;background:none}
+.band-6 .chapter-heading h2{max-width:12ch}
+.band-7 .band-inner{grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:center}
+.band-7 button{grid-column:2;justify-self:start}
+@media(max-width:700px){.band .band-inner{grid-template-columns:1fr;gap:1.35rem}.band-2 .chapter-heading,.band-5 .chapter-heading,.band-2 .chapter-copy,.band-5 .chapter-copy,.band-7 button{grid-column:1;grid-row:auto}.band{padding:3.15rem 0}.chapter-copy{padding:1.45rem}}
