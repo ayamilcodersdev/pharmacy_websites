@@ -59,3 +59,7 @@ footer{background:#dfe9dc}.foot p{margin:0;color:#294b3d;font-size:.86rem}
 .band-7 .band-inner{grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:center}
 .band-7 button{grid-column:2;justify-self:start}
 @media(max-width:700px){.band .band-inner{grid-template-columns:1fr;gap:1.35rem}.band-2 .chapter-heading,.band-5 .chapter-heading,.band-2 .chapter-copy,.band-5 .chapter-copy,.band-7 button{grid-column:1;grid-row:auto}.band{padding:3.15rem 0}.chapter-copy{padding:1.45rem}}
+.chapter-note{margin:1.7rem 0 0;padding:1rem 1.15rem;background:#dcebd9;border-left:3px solid #5e926e;border-radius:0 .7rem .7rem 0;color:#113b30}
+.chapter-note dt{font:700 .73rem/1.45 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.075em}
+.chapter-note dd{margin:.35rem 0 0;font-size:1rem;line-height:1.5}
+.band-3 .chapter-note{background:#274b3f;border-color:#a2ccaa;color:#f4f9ec}
