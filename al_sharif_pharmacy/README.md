@@ -33,7 +33,7 @@ Topics: `html` · `css` · `javascript` · `responsive-design` · `static-site` 
 | `sources.html` | Provenance and scope limits |
 | `address-guide.html` | Read, copy, and share the listed address |
 
-Shared files: `styles.css` (responsive layout and reduced-motion treatment), `site.js` (progressive copy-address control), `route.svg` (original, decorative route motif).
+Shared files: `styles.css` (compiled Tailwind CSS v4 layout and reduced-motion treatment), `site.js` (progressive copy-address control), `route.svg` (original, decorative route motif).
 
 ## Run locally
 
@@ -44,6 +44,10 @@ Shared files: `styles.css` (responsive layout and reduced-motion treatment), `si
    ```
 3. Visit `http://localhost:8000/` and navigate among all seven pages.
 4. In a clipboard-enabled browser context, try **Copy address**. If unavailable, select and copy the printed address.
+
+## Rebuild the stylesheet
+
+With Node.js and npm, run `npm ci` and then `npm run build`. Tailwind CSS and its official CLI are pinned in `package.json` and `package-lock.json`. Edit `styles.input.css`; commit the compiled `styles.css` for GitHub Pages. No runtime CDN or hosting build is required.
 
 ## Verification
 

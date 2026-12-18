@@ -1,0 +1,103 @@
+@import "tailwindcss" source(none);
+@source "./*.html";
+
+@theme {
+ --breakpoint-mid: 51.25rem;
+ --breakpoint-compact: 29.375rem;
+ --color-paper: #f3f6ef;
+ --color-ink: #102e29;
+ --color-muted: #3c5950;
+ --color-moss: #173d32;
+ --color-mint: #d8f89f;
+ --color-edge: #cbdad0;
+ --color-ivory: #fcfdf9;
+}
+:root{color-scheme:light}
+body{@apply bg-paper font-sans leading-relaxed text-ink}
+a{@apply underline-offset-4}
+a:focus-visible,button:focus-visible,summary:focus-visible{@apply outline-3 outline-offset-4 outline-[#047e60]}
+.skip{@apply absolute top-2 left-2 z-10 -translate-y-[180%] bg-white px-3 py-2 focus:translate-y-0}
+.wrap{@apply mx-auto w-[calc(100%-2rem)] max-w-[1160px]}
+.notice{@apply bg-mint py-1.5 text-sm}
+.top{@apply border-b border-edge bg-ivory}
+.bar,.foot{@apply flex flex-wrap items-center justify-between gap-4 py-4}
+.brand{@apply flex items-center gap-2.5 leading-tight font-extrabold no-underline}
+.brand small{@apply mt-0.5 block text-xs font-medium text-muted}
+.mark{@apply rounded-lg bg-moss px-2 py-1 text-mint}
+.top nav{@apply flex flex-wrap gap-1}
+.top nav a{@apply rounded-full px-2 py-1 text-sm no-underline hover:bg-[#dceddc] hover:underline}
+.top nav a[aria-current]{@apply bg-[#dceddc] underline}
+.hero{@apply grid items-center gap-8 py-10 mid:min-h-[76svh] mid:grid-cols-[1.44fr_1fr] mid:gap-14 mid:py-20}
+.eyebrow,.locator,.band-kicker,.feature-top,.rail>span,.rail nav small{@apply font-mono text-xs leading-normal tracking-widest uppercase}
+h1{@apply my-4 max-w-[15ch] text-[clamp(2.55rem,7vw,5.6rem)] leading-[.99] font-extrabold tracking-[-.064em]}
+h2{@apply leading-[1.08] font-bold tracking-[-.036em]}
+.hero p{@apply mb-5 max-w-[65ch] text-lg text-muted}
+.buttons{@apply flex flex-wrap gap-2.5}
+.button,button{@apply inline-block cursor-pointer rounded-full border border-edge px-4 py-2 text-sm font-semibold no-underline hover:border-moss}
+button[hidden]{@apply hidden}
+.solid{@apply border-moss bg-moss text-white}
+.loc{@apply relative flex min-h-64 flex-col justify-end overflow-hidden bg-moss p-5 text-white mid:min-h-[clamp(22rem,52vh,34rem)]}
+.loc img{@apply absolute inset-0 size-full object-cover opacity-85}
+.loc>*:not(img){@apply relative}
+.loc h2{@apply my-1.5 text-[clamp(2rem,5vw,3rem)]}
+.loc p,.loc small,.locator{@apply text-[#deedcf]}
+.loc p{@apply mb-1}
+.loc small{@apply block text-xs}
+.locator{@apply flex flex-wrap gap-3}
+.rail{@apply bg-moss py-4 text-ivory}
+.rail{padding-inline:max(1rem,calc((100% - 1160px)/2))}
+.rail>span,.rail nav small{@apply text-[#c3ecb3]}
+.rail nav{@apply mt-2.5 grid grid-cols-2 gap-px border border-[#516d61] bg-[#516d61] compact:grid-cols-4 mid:grid-cols-7}
+.rail nav a{@apply bg-moss p-2.5 text-sm leading-tight no-underline hover:bg-[#285649] hover:text-white}
+.rail nav small{@apply mb-1 block}
+.bands{@apply border-t border-edge}
+.band{@apply grid items-center border-b border-edge bg-ivory py-12 mid:min-h-[98svh] mid:py-24}
+.band .band-inner{@apply grid items-center gap-10 mid:grid-cols-[2fr_3fr] mid:gap-16}
+.band-2 .band-inner,.band-5 .band-inner{@apply mid:grid-cols-[3fr_2fr]}
+.band-2 .chapter-heading,.band-5 .chapter-heading{@apply mid:col-start-2 mid:row-start-1}
+.band-2 .stage-feature,.band-5 .stage-feature{@apply mid:col-start-1 mid:row-start-1}
+.band-2{@apply bg-[#e4efdf]}
+.band-3{@apply bg-[#14392f] text-[#fcfff6]}
+.band-4{@apply bg-[#f4f8e9]}
+.band-5{@apply bg-[#dfefc8]}
+.band-7{@apply bg-[#dce9de]}
+.band-kicker{@apply font-semibold text-[#235d49]}
+.band-3 .band-kicker,.band-3 .editorial-copy p{@apply text-[#d5e9d9]}
+.chapter-heading h2{@apply mt-4 max-w-[16ch] text-[clamp(2rem,4.8vw,3.85rem)]}
+.chapter-heading .editorial-copy{@apply mt-6 border-t border-[#98b9a3] pt-4}
+.editorial-copy p{@apply max-w-[57ch] text-[clamp(1.04rem,1.8vw,1.2rem)] text-muted}
+.editorial-copy p+p{@apply mt-4}
+.stage-feature{@apply min-w-0 text-ink}
+.band-3 .stage-feature{@apply text-white}
+.feature-top{@apply flex flex-wrap justify-between gap-2 border-b border-[#91ac9b] pb-3 font-bold}
+.feature-context{@apply my-5 text-[clamp(1.2rem,2.5vw,1.9rem)] leading-tight font-bold}
+.records>div{@apply grid grid-cols-[minmax(5rem,.62fr)_minmax(0,1fr)] gap-3 border-t border-[#a2b6a4] py-3}
+.records dt{@apply text-xs font-bold tracking-wider uppercase}
+.records dd{@apply m-0}
+.records a,.feature-link,.topic-list a,.foot a{@apply underline}
+.feature-steps{@apply ml-6 list-decimal}
+.feature-steps li{@apply border-t border-[#a2b6a4] py-3 marker:font-bold}
+.feature-steps span{@apply block opacity-85}
+.compare{@apply grid gap-3 compact:grid-cols-2}
+.compare div{@apply border-t border-[#91ac9b] pt-3}
+.compare h3,.topic-list h3{@apply mb-2 font-bold}
+.compare p,.stage-feature .diagram-label,.topic-list p{@apply text-sm leading-normal}
+.mapboard{@apply relative min-h-52 overflow-hidden bg-moss text-white}
+.mapboard img{@apply absolute inset-0 size-full object-cover}
+.mapboard div{@apply relative grid min-h-52 content-center gap-1 p-5}
+.mapboard span{@apply font-mono text-xs tracking-wider text-[#d9f1c7]}
+.mapboard strong{@apply mb-2 text-xl}
+.stage-feature .diagram-label{@apply mt-2.5}
+.feature-link{@apply mt-4 inline-block font-semibold}
+.topic-list details{@apply mb-1 border-b border-[#91ac9b] py-3}
+.topic-list summary{@apply cursor-pointer font-semibold}
+.topic-list p{@apply mt-2.5}
+.topic-list a{@apply mt-2 inline-block text-sm}
+.feature-actions{@apply mt-4 flex flex-wrap gap-3}
+.status:empty{@apply hidden}
+.next.wrap{@apply my-8 border-t border-edge py-5}
+.next h2{@apply my-2 text-2xl}
+.next .num{@apply font-mono text-xs uppercase}
+.next a{@apply mt-2 inline-block underline}
+footer{@apply border-t border-edge bg-[#dfe9dc] text-sm text-[#294b3d]}
+@media(prefers-reduced-motion:no-preference){.loc img{animation:float 11s ease-in-out infinite alternate}@keyframes float{from{transform:scale(1.01)}to{transform:scale(1.065) translate(1%,-1%)}}}
