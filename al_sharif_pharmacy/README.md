@@ -48,10 +48,10 @@ Shared files: `styles.css` (responsive layout and reduced-motion treatment), `si
 ## Verification
 
 - Navigation and assets are relative, allowing the whole folder to be copied as a unit.
-- The FAQ works without JavaScript. The copy action is progressively enhanced.
+- Every page and FAQ section works without JavaScript. The copy action is progressively enhanced.
 - The Google Maps link is an address search, not an official or geocoded storefront pin.
 - The prototype uses original vector art and no remote assets on its HTML pages. README badges are external.
-- Each of the seven pages contains a hero, six informational sections, a next-page panel, and a verified-source address section. Pages have a visible unofficial notice and a no-index instruction. No-index is not access control.
+- Each of the seven pages contains seven separately stacked, full-width content bands, plus a hero and next-page panel. Pages have a visible unofficial notice and a no-index instruction. No-index is not access control.
 - No authentic logo with documented reuse permission was found. The decorative star and route artwork are not represented as business branding.
 
 Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).

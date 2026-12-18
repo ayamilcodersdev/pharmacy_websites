@@ -26,3 +26,21 @@ footer{background:#dfe9dc}.foot p{margin:0;color:#294b3d;font-size:.86rem}
 @media(max-width:830px){.hero{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.cards{grid-template-columns:1fr}.address button{margin-left:0}.bar{padding:.9rem 0}.loc{min-height:14rem}}
 @media(prefers-reduced-motion:no-preference){.loc img{animation:float 11s ease-in-out infinite alternate}.button,button{transition:box-shadow .15s ease}@keyframes float{from{transform:scale(1.01)}to{transform:scale(1.065) translate(1%,-1%)}}}
+
+/* Editorial full-width content bands. The hero and next-page link sit outside the numbered flow. */
+.bands{border-top:1px solid var(--edge)}
+.band{margin:0;min-height:15.5rem;border-bottom:1px solid #c5d6c9;border-radius:0;background:#fbfcf7;display:block;padding:clamp(2.45rem,6.5vw,6.4rem) 0;color:var(--ink)}
+.band-inner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr);align-items:start;gap:.65rem clamp(1.25rem,8vw,7rem)}
+.band-kicker{grid-column:1 / -1;font:.77rem/1.5 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:#235d49}
+.band h2{margin:.12rem 0 0;font-size:clamp(2rem,4.8vw,3.85rem);max-width:19ch}
+.band p{font-size:clamp(1.05rem,1.9vw,1.26rem);line-height:1.65;color:var(--muted);margin:.22rem 0 0;max-width:58ch}
+.band-2{background:#e4efdf}
+.band-3{background:#14392f;color:#fcfff6}.band-3 .band-kicker,.band-3 p{color:#d5e9d9}
+.band-4 .band-inner,.band-6 .band-inner{grid-template-columns:1fr}.band-4 p,.band-6 p{max-width:67ch}
+.band-4{background:#f4f8e9}
+.band-5{background:#dfefc8}
+.band-6{background:#fbfcf7}
+.band-7{background:#dce9de}.band-7 .band-inner{grid-template-columns:minmax(0,1fr) auto;align-items:end}
+.band-7 .status{grid-column:1 / -1}.band-7 a{font-weight:650}.band-7 button{margin:0;justify-self:start}
+.next.wrap{margin:2.2rem auto;min-height:0}
+@media(max-width:660px){.band-inner,.band-7 .band-inner{grid-template-columns:1fr}.band{min-height:0;padding:2.35rem 0}.band h2{font-size:clamp(1.7rem,7.9vw,2.7rem)}}
