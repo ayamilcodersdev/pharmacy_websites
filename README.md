@@ -14,6 +14,7 @@
 | Project | Purpose | Live preview |
 | --- | --- | --- |
 | Al-Sharif Pharmacy | Seven informational pages centered on the location recorded in the provincial directory. | [Preview Al-Sharif Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/) |
+| New Inshal Medicine | Public-record wayfinding concept for Hospital Road, Sadiqabad. | [Preview New Inshal Medicine](https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/) |
 
 ## Browse and preview
 

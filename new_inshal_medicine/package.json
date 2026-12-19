@@ -1,0 +1,8 @@
+{
+  "name": "new-inshal-medicine-concept",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {"build": "tailwindcss -i ./styles.input.css -o ./styles.css --minify"},
+  "devDependencies": {"@tailwindcss/cli": "4.3.5", "tailwindcss": "4.3.5"}
+}
+
