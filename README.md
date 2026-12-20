@@ -15,6 +15,7 @@
 | --- | --- | --- |
 | Al-Sharif Pharmacy | Seven informational pages centered on the location recorded in the provincial directory. | [Preview Al-Sharif Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/) |
 | New Inshal Medicine | Public-record wayfinding concept for Hospital Road, Sadiqabad. | [Preview New Inshal Medicine](https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/) |
+| Pak Pharmacy | Hospital Road directory and landmark concept. | [Preview Pak Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/) |
 
 ## Browse and preview
 
@@ -30,6 +31,7 @@
 | `index.html` | Searchable category gallery |
 | `assets/` | Local gallery CSS and JavaScript |
 | `al_sharif_pharmacy/` | Independent project site and source notes |
+| `pak_pharmacy/` | Hospital Road field guide and project documentation |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
