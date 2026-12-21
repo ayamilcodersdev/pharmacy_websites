@@ -1,6 +1,6 @@
 # Jillani Folio · Huzaifa Pharmacy Plus
 
-[Live preview (after publication)](https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/) · [Punjab CDSL source](https://cdsl.pshealthpunjab.gov.pk/src/LicensedOutletList.aspx?ctl00_ContentPlaceHolder1_RadGrid1ChangePage=929_50)
+[Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/) · [Punjab CDSL source](https://cdsl.pshealthpunjab.gov.pk/src/LicensedOutletList.aspx?ctl00_ContentPlaceHolder1_RadGrid1ChangePage=929_50)
 
 Independent Ayamil Coders portfolio concept, not affiliated with the featured outlet. Uses the exact public directory identity and address; no map pin, hours, contacts, services, medication guidance, products or orders are provided.
 
