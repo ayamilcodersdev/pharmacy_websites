@@ -16,6 +16,7 @@
 | Al-Sharif Pharmacy | Seven informational pages centered on the location recorded in the provincial directory. | [Preview Al-Sharif Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/) |
 | New Inshal Medicine | Public-record wayfinding concept for Hospital Road, Sadiqabad. | [Preview New Inshal Medicine](https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/) |
 | Pak Pharmacy | Hospital Road directory and landmark concept. | [Preview Pak Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/) |
+| Huzaifa Pharmacy Plus | An address and landmark guide grounded in Punjab’s public outlet directory. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/) |
 
 ## Browse and preview
 
