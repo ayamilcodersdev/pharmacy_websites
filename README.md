@@ -17,6 +17,7 @@
 | New Inshal Medicine | Public-record wayfinding concept for Hospital Road, Sadiqabad. | [Preview New Inshal Medicine](https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/) |
 | Pak Pharmacy | Hospital Road directory and landmark concept. | [Preview Pak Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/) |
 | Huzaifa Pharmacy Plus | An address and landmark guide grounded in Punjab’s public outlet directory. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/) |
+| M/S Allah Tawakal Medicine Company | A source-led address index for Cinema Road and Civil Hospital landmarks. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/) |
 
 ## Browse and preview
 
