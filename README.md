@@ -19,6 +19,8 @@
 | Huzaifa Pharmacy Plus | An address and landmark guide grounded in Punjab’s public outlet directory. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/) |
 | M/S Allah Tawakal Medicine Company | A source-led address index for Cinema Road and Civil Hospital landmarks. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/) |
 
+| M/S A.R Pharmacy | Roadmark: source-led address and landmark concept for Kacha Shahi Road. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/) |
+
 ## Browse and preview
 
 1. Open the category gallery and choose **View website**.
@@ -34,6 +36,7 @@
 | `assets/` | Local gallery CSS and JavaScript |
 | `al_sharif_pharmacy/` | Independent project site and source notes |
 | `pak_pharmacy/` | Hospital Road field guide and project documentation |
+| `ar_pharmacy/` | Roadmark address-led seven-page concept and documentation |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
