@@ -17,9 +17,9 @@
 | New Inshal Medicine | Public-record wayfinding concept for Hospital Road, Sadiqabad. | [Preview New Inshal Medicine](https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/) |
 | Pak Pharmacy | Hospital Road directory and landmark concept. | [Preview Pak Pharmacy](https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/) |
 | Huzaifa Pharmacy Plus | An address and landmark guide grounded in Punjab’s public outlet directory. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/) |
-| M/S Allah Tawakal Medicine Company | A source-led address index for Cinema Road and Civil Hospital landmarks. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/) |
-
+| M/S Allah Tawakal Medicine Company | A source-led address index for Cinema Road and Civil Hospital landmarks. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/) | 
 | M/S A.R Pharmacy | Roadmark: source-led address and landmark concept for Kacha Shahi Road. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/) |
+| M/S Nisar Medical Store | Offset Journal: seven-page address and source reading concept for Satellite Town Chowk. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/) · [Project guide](./nisar_medical_store/README.md) |
 
 ## Browse and preview
 
@@ -37,6 +37,7 @@
 | `al_sharif_pharmacy/` | Independent project site and source notes |
 | `pak_pharmacy/` | Hospital Road field guide and project documentation |
 | `ar_pharmacy/` | Roadmark address-led seven-page concept and documentation |
+| `nisar_medical_store/` | Offset Journal seven-page independent concept and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
