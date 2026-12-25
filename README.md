@@ -20,6 +20,7 @@
 | M/S Allah Tawakal Medicine Company | A source-led address index for Cinema Road and Civil Hospital landmarks. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/) | 
 | M/S A.R Pharmacy | Roadmark: source-led address and landmark concept for Kacha Shahi Road. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/) |
 | M/S Nisar Medical Store | Offset Journal: seven-page address and source reading concept for Satellite Town Chowk. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/) · [Project guide](./nisar_medical_store/README.md) |
+| M/S Umer Deen Pharmacy | Landmark Index: a Manthar Road public-record reading concept. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/) · [Project guide](./umer_deen_pharmacy/README.md) |
 
 ## Browse and preview
 
@@ -38,6 +39,7 @@
 | `pak_pharmacy/` | Hospital Road field guide and project documentation |
 | `ar_pharmacy/` | Roadmark address-led seven-page concept and documentation |
 | `nisar_medical_store/` | Offset Journal seven-page independent concept and source notes |
+| `umer_deen_pharmacy/` | Landmark Index seven-page independent concept and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
