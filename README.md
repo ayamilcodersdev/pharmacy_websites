@@ -21,6 +21,7 @@
 | M/S A.R Pharmacy | Roadmark: source-led address and landmark concept for Kacha Shahi Road. | [Open live website](https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/) |
 | M/S Nisar Medical Store | Offset Journal: seven-page address and source reading concept for Satellite Town Chowk. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/) · [Project guide](./nisar_medical_store/README.md) |
 | M/S Umer Deen Pharmacy | Landmark Index: a Manthar Road public-record reading concept. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/) · [Project guide](./umer_deen_pharmacy/README.md) |
+| M/S Shahid Medical Store | Waymark Journal: a seven-page source-led locality and landmark guide. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/shahid_medical_store/) · [Project guide](./shahid_medical_store/README.md) |
 
 ## Browse and preview
 
@@ -40,6 +41,7 @@
 | `ar_pharmacy/` | Roadmark address-led seven-page concept and documentation |
 | `nisar_medical_store/` | Offset Journal seven-page independent concept and source notes |
 | `umer_deen_pharmacy/` | Landmark Index seven-page independent concept and source notes |
+| `shahid_medical_store/` | Waymark Journal seven-page independent concept and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
