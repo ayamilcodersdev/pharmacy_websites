@@ -22,6 +22,7 @@
 | M/S Nisar Medical Store | Offset Journal: seven-page address and source reading concept for Satellite Town Chowk. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/) · [Project guide](./nisar_medical_store/README.md) |
 | M/S Umer Deen Pharmacy | Landmark Index: a Manthar Road public-record reading concept. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/) · [Project guide](./umer_deen_pharmacy/README.md) |
 | M/S Shahid Medical Store | Waymark Journal: a seven-page source-led locality and landmark guide. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/shahid_medical_store/) · [Project guide](./shahid_medical_store/README.md) |
+| M/S Hunaiz Pharmacy | Street Index: public-record street and landmark reading. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/hunaiz_pharmacy/) · [Project guide](./hunaiz_pharmacy/README.md) |
 
 ## Browse and preview
 
@@ -42,6 +43,7 @@
 | `nisar_medical_store/` | Offset Journal seven-page independent concept and source notes |
 | `umer_deen_pharmacy/` | Landmark Index seven-page independent concept and source notes |
 | `shahid_medical_store/` | Waymark Journal seven-page independent concept and source notes |
+| `hunaiz_pharmacy/` | Street Index seven-page independent concept and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
