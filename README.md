@@ -23,6 +23,7 @@
 | M/S Umer Deen Pharmacy | Landmark Index: a Manthar Road public-record reading concept. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/) · [Project guide](./umer_deen_pharmacy/README.md) |
 | M/S Shahid Medical Store | Waymark Journal: a seven-page source-led locality and landmark guide. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/shahid_medical_store/) · [Project guide](./shahid_medical_store/README.md) |
 | M/S Hunaiz Pharmacy | Street Index: public-record street and landmark reading. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/hunaiz_pharmacy/) · [Project guide](./hunaiz_pharmacy/README.md) |
+| M/S Nomani Medical Store | Road Ledger: seven-page public-record address reading and local comparison aid. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/nomani_medical_store/) · [Project guide](./nomani_medical_store/README.md) |
 
 ## Browse and preview
 
@@ -44,6 +45,7 @@
 | `umer_deen_pharmacy/` | Landmark Index seven-page independent concept and source notes |
 | `shahid_medical_store/` | Waymark Journal seven-page independent concept and source notes |
 | `hunaiz_pharmacy/` | Street Index seven-page independent concept and source notes |
+| `nomani_medical_store/` | Road Ledger seven-page independent concept and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
