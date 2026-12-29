@@ -24,6 +24,7 @@
 | M/S Shahid Medical Store | Waymark Journal: a seven-page source-led locality and landmark guide. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/shahid_medical_store/) · [Project guide](./shahid_medical_store/README.md) |
 | M/S Hunaiz Pharmacy | Street Index: public-record street and landmark reading. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/hunaiz_pharmacy/) · [Project guide](./hunaiz_pharmacy/README.md) |
 | M/S Nomani Medical Store | Road Ledger: seven-page public-record address reading and local comparison aid. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/nomani_medical_store/) · [Project guide](./nomani_medical_store/README.md) |
+| M/S Muaz Medical Store | Turnpoint location and print guide. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/muaz_medical_store/) |
 
 ## Browse and preview
 
