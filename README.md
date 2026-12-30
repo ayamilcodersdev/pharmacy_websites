@@ -25,6 +25,7 @@
 | M/S Hunaiz Pharmacy | Street Index: public-record street and landmark reading. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/hunaiz_pharmacy/) · [Project guide](./hunaiz_pharmacy/README.md) |
 | M/S Nomani Medical Store | Road Ledger: seven-page public-record address reading and local comparison aid. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/nomani_medical_store/) · [Project guide](./nomani_medical_store/README.md) |
 | M/S Muaz Medical Store | Turnpoint location and print guide. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/muaz_medical_store/) |
+| M/S Al Hadi Medical Store | Millmark: KLP Road landmark and address checklist. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/al_hadi_medical_store/) · [Project guide](./al_hadi_medical_store/README.md) |
 
 ## Browse and preview
 
@@ -47,6 +48,7 @@
 | `shahid_medical_store/` | Waymark Journal seven-page independent concept and source notes |
 | `hunaiz_pharmacy/` | Street Index seven-page independent concept and source notes |
 | `nomani_medical_store/` | Road Ledger seven-page independent concept and source notes |
+| `al_hadi_medical_store/` | Millmark concept, checklist and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
