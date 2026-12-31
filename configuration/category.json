@@ -1,0 +1,92 @@
+{
+  "repository": "pharmacy_websites",
+  "category": "Pharmacy",
+  "count": 14,
+  "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
+  "projects": [
+    {
+      "name": "Al-Sharif Pharmacy",
+      "folder": "al_sharif_pharmacy",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_sharif_pharmacy/",
+      "description": "Check the pharmacy location against the listing in Punjab’s public directory."
+    },
+    {
+      "name": "New Inshal Medicine",
+      "folder": "new_inshal_medicine",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/new_inshal_medicine/",
+      "description": "Plan a visit using the address listed in Punjab’s public directory."
+    },
+    {
+      "name": "Pak Pharmacy",
+      "folder": "pak_pharmacy",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/pak_pharmacy/",
+      "description": "Find the outlet and check its public listing before visiting."
+    },
+    {
+      "name": "Huzaifa Pharmacy Plus",
+      "folder": "huzaifa_pharmacy_plus",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/huzaifa_pharmacy_plus/",
+      "description": "An address and landmark guide grounded in Punjab’s public outlet directory."
+    },
+    {
+      "name": "M/S Allah Tawakal Medicine Company",
+      "folder": "allah_tawakal_medicine_company",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/allah_tawakal_medicine_company/",
+      "description": "A source-led address index for Cinema Road and Civil Hospital landmarks."
+    },
+    {
+      "name": "M/S A.R Pharmacy",
+      "folder": "ar_pharmacy",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/ar_pharmacy/",
+      "description": "A source-led Roadmark address guide and accessibility concept for Kacha Shahi Road."
+    },
+    {
+      "name": "M/S Nisar Medical Store",
+      "folder": "nisar_medical_store",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/nisar_medical_store/",
+      "description": "Offset Journal: a public-record address and landmark reading concept."
+    },
+    {
+      "name": "M/S Umer Deen Pharmacy",
+      "folder": "umer_deen_pharmacy",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/umer_deen_pharmacy/",
+      "description": "Landmark Index: a public-record address and visitor orientation guide for Manthar Road."
+    },
+    {
+      "name": "M/S Shahid Medical Store",
+      "folder": "shahid_medical_store",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/shahid_medical_store/",
+      "description": "Waymark Journal: a seven-page independent public-record reading of Basti Mian Sab, Manthar Road and the listed landmark."
+    },
+    {
+      "name": "M/S Hunaiz Pharmacy",
+      "folder": "hunaiz_pharmacy",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/hunaiz_pharmacy/",
+      "description": "Street Index: a seven-page independent public-record reading of Shoaib Town, Jamal Din Wali Road and its listed landmark."
+    },
+    {
+      "name": "M/S Nomani Medical Store",
+      "folder": "nomani_medical_store",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/nomani_medical_store/",
+      "description": "Road Ledger: a seven-page independent public-record reading of Shahbazpur Road, Adda Kaman Bhutta and its listed Jamia Masjid landmark."
+    },
+    {
+      "name": "M/S Muaz Medical Store",
+      "folder": "muaz_medical_store",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/muaz_medical_store/",
+      "description": "Turnpoint: an independent public-record guide to Kot Sabzal and a printable address reference card."
+    },
+    {
+      "name": "M/S Al Hadi Medical Store",
+      "folder": "al_hadi_medical_store",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_hadi_medical_store/",
+      "description": "Millmark: an independent public-record reading of KLP Road and its listed landmark."
+    },
+    {
+      "name": "M/S Rashid Shakeel Medical Store",
+      "folder": "rashid_shakeel_medical_store",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/rashid_shakeel_medical_store/",
+      "description": "Signpost 214: seven directory-literacy chapters and a private printable verification notebook."
+    }
+  ]
+}
