@@ -26,6 +26,7 @@
 | M/S Nomani Medical Store | Road Ledger: seven-page public-record address reading and local comparison aid. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/nomani_medical_store/) · [Project guide](./nomani_medical_store/README.md) |
 | M/S Muaz Medical Store | Turnpoint location and print guide. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/muaz_medical_store/) |
 | M/S Al Hadi Medical Store | Millmark: KLP Road landmark and address checklist. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/al_hadi_medical_store/) · [Project guide](./al_hadi_medical_store/README.md) |
+| M/S Rashid Shakeel Medical Store | Signpost 214: Tillu Road and Adda 214/P address study and private reference notebook. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/rashid_shakeel_medical_store/) · [Project guide](./rashid_shakeel_medical_store/README.md) |
 
 ## Browse and preview
 
@@ -49,6 +50,7 @@
 | `hunaiz_pharmacy/` | Street Index seven-page independent concept and source notes |
 | `nomani_medical_store/` | Road Ledger seven-page independent concept and source notes |
 | `al_hadi_medical_store/` | Millmark concept, checklist and source notes |
+| `rashid_shakeel_medical_store/` | Signpost 214 seven-page independent concept and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
