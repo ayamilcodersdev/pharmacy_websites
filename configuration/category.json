@@ -1,7 +1,7 @@
 {
   "repository": "pharmacy_websites",
   "category": "Pharmacy",
-  "count": 14,
+  "count": 15,
   "gallery": "https://ayamilcodersdev.github.io/pharmacy_websites/",
   "projects": [
     {
@@ -87,6 +87,12 @@
       "folder": "rashid_shakeel_medical_store",
       "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/rashid_shakeel_medical_store/",
       "description": "Signpost 214: seven directory-literacy chapters and a private printable verification notebook."
+    },
+    {
+      "name": "M/S Al- Rasheed Pharma Solutions",
+      "folder": "al_rasheed_pharma_solutions",
+      "preview": "https://ayamilcodersdev.github.io/pharmacy_websites/al_rasheed_pharma_solutions/",
+      "description": "MARKET / 09–10: a seven-page public-directory address study and private printable folio for Al Madina General Market and KLP Road."
     }
   ]
 }
