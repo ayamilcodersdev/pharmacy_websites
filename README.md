@@ -29,6 +29,8 @@
 | M/S Rashid Shakeel Medical Store | Signpost 214: Tillu Road and Adda 214/P address study and private reference notebook. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/rashid_shakeel_medical_store/) · [Project guide](./rashid_shakeel_medical_store/README.md) |
 | M/S Al- Rasheed Pharma Solutions | MARKET / 09–10: public-directory address study, market notation and private printable folio. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/al_rasheed_pharma_solutions/) · [Project guide](./al_rasheed_pharma_solutions/README.md) |
 
+| M/S Al-Bari Medical Store | ACROSS: seven-page directory address reading and printable verification folio. | [Live preview](https://ayamilcodersdev.github.io/pharmacy_websites/al_bari_medical_store/) · [Project guide](./al_bari_medical_store/README.md) |
+
 ## Browse and preview
 
 1. Open the category gallery and choose **View website**.
@@ -53,6 +55,7 @@
 | `al_hadi_medical_store/` | Millmark concept, checklist and source notes |
 | `rashid_shakeel_medical_store/` | Signpost 214 seven-page independent concept and source notes |
 | `al_rasheed_pharma_solutions/` | MARKET / 09–10 seven-page concept and source notes |
+| `al_bari_medical_store/` | ACROSS independent seven-page concept and source notes |
 | `.nojekyll` | Serves static files without Jekyll processing |
 
 ## Hosting
